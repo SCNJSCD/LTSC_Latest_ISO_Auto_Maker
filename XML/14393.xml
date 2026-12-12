@@ -1,39 +1,39 @@
 ﻿<metalink xmlns="urn:ietf:params:xml:ns:metalink"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="metalink4.xsd">
-	<file name="KB5131291-x86.msu">
+	<file name="KB5143581-x86.msu">
 		<language>x86</language>
-		<hash type="sha-1">3f5c1bf0a020fc6faa95b4d5235410c0029f2f22</hash>
-		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/11/windows10.0-kb5131291-x86_3f5c1bf0a020fc6faa95b4d5235410c0029f2f22.msu</url>
+		<hash type="sha-1">f0e314d6c3678a8aa8da85363f1dfb8f952b4c8a</hash>
+		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5143581-x86_f0e314d6c3678a8aa8da85363f1dfb8f952b4c8a.msu</url>
 	</file>
-	<file name="KB5131083-x86.msu">
+	<file name="KB5137295-x86.msu">
 		<language>x86</language>
-		<hash type="sha-1">09c0cde28e19c8a63ee7561352ba9d33dbd9ee67</hash>
-		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/11/windows10.0-kb5131083-x86_09c0cde28e19c8a63ee7561352ba9d33dbd9ee67.msu</url>
+		<hash type="sha-1">458ef246722e139b13b09506de04b1c659ce9c8e</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137295-x86-ndp48_458ef246722e139b13b09506de04b1c659ce9c8e.msu</url>
 	</file>
-	<file name="KB5127684-x86.msu">
+	<file name="KB5134638-x86.msu">
 		<language>x86</language>
-		<hash type="sha-1">f9c13ae37595c742e127a55eb7a0f03aa973a7a2</hash>
-		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/10/windows10.0-kb5127684-x86-ndp48_f9c13ae37595c742e127a55eb7a0f03aa973a7a2.msu</url>
+		<hash type="sha-1">14823b08ce6e0f1411402ae892ea3d8e1cd0beb4</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5134638-x86_14823b08ce6e0f1411402ae892ea3d8e1cd0beb4.msu</url>
 	</file>
 	<file name="KB5068794-x86.cab">
 		<language>x86</language>
 		<hash type="sha-1">6cf77fd5b0f590fda58604e3cd2cc7b1fa0ea1c3</hash>
 		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/crup/2025/10/windows10.0-kb5068794-x86_6cf77fd5b0f590fda58604e3cd2cc7b1fa0ea1c3.cab</url>
 	</file>
-	<file name="KB5131291-x64.msu">
+	<file name="KB5143581-x64.msu">
 		<language>x64</language>
-		<hash type="sha-1">d8d8e50d7311255186cfec29c7851d690d50dc06</hash>
-		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/11/windows10.0-kb5131291-x64_d8d8e50d7311255186cfec29c7851d690d50dc06.msu</url>
+		<hash type="sha-1">a44a2f58c9a7b0d1d7a623987553c969d24fec47</hash>
+		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5143581-x64_a44a2f58c9a7b0d1d7a623987553c969d24fec47.msu</url>
 	</file>
-	<file name="KB5131083-x64.msu">
+	<file name="KB5137295-x64.msu">
 		<language>x64</language>
-		<hash type="sha-1">e58efc0fc4de2972bf79a59ba35dc0e533b68728</hash>
-		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/11/windows10.0-kb5131083-x64_e58efc0fc4de2972bf79a59ba35dc0e533b68728.msu</url>
+		<hash type="sha-1">eb1ccfedc79b8ab6da4e1084f3139ee6e71c2205</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137295-x64-ndp48_eb1ccfedc79b8ab6da4e1084f3139ee6e71c2205.msu</url>
 	</file>
-	<file name="KB5127684-x64.msu">
+	<file name="KB5134638-x64.msu">
 		<language>x64</language>
-		<hash type="sha-1">8d929ad165d692757d1942abb859f352cdd8d00f</hash>
-		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/10/windows10.0-kb5127684-x64-ndp48_8d929ad165d692757d1942abb859f352cdd8d00f.msu</url>
+		<hash type="sha-1">1c509c9ac726c349e6699e40467cd1f30cb6568d</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5134638-x64_1c509c9ac726c349e6699e40467cd1f30cb6568d.msu</url>
 	</file>
 	<file name="KB5068794-x64.cab">
 		<language>x64</language>
