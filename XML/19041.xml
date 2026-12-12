@@ -1,0 +1,33 @@
+﻿<metalink xmlns="urn:ietf:params:xml:ns:metalink"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="metalink4.xsd">
+	<file name="KB5136493-x86.msu">
+		<language>x86</language>
+		<hash type="sha-1">20445b8ad70c7d6886a1e37438ea85d17328287c</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/updt/2026/11/windows10.0-kb5136493-x86_20445b8ad70c7d6886a1e37438ea85d17328287c.msu</url>
+	</file>
+	<file name="KB5127689-x86.msu">
+		<language>x86</language>
+		<hash type="sha-1">87df887032a28e3df56a376435a15dfbb6c3e6c7</hash>
+		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/10/windows10.0-kb5127689-x86-ndp481_87df887032a28e3df56a376435a15dfbb6c3e6c7.msu</url>
+	</file>
+	<file name="KB5126029-x86.cab">
+		<language>x86</language>
+		<hash type="sha-1">5f39d0b992d779126e60628c404928a55aa51ae6</hash>
+		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/crup/2026/09/windows10.0-kb5126029-x86_5f39d0b992d779126e60628c404928a55aa51ae6.cab</url>
+	</file>
+	<file name="KB5136493-x64.msu">
+		<language>x64</language>
+		<hash type="sha-1">11be8880831b3f254f40a9a9176f1b1886e339bc</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/updt/2026/11/windows10.0-kb5136493-x64_11be8880831b3f254f40a9a9176f1b1886e339bc.msu</url>
+	</file>
+	<file name="KB5127689-x64.msu">
+		<language>x64</language>
+		<hash type="sha-1">36c0c67ff3e4ff41ce76b4d4adc607e8cf3d30d0</hash>
+		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/10/windows10.0-kb5127689-x64-ndp481_36c0c67ff3e4ff41ce76b4d4adc607e8cf3d30d0.msu</url>
+	</file>
+	<file name="KB5126029-x64.cab">
+		<language>x64</language>
+		<hash type="sha-1">34118900915d9aedd38ea87f586ae31c59ad98bb</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/crup/2026/09/windows10.0-kb5126029-x64_34118900915d9aedd38ea87f586ae31c59ad98bb.cab</url>
+	</file>
+</metalink>

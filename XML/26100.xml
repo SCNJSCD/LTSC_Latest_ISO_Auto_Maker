@@ -1,0 +1,18 @@
+﻿<metalink xmlns="urn:ietf:params:xml:ns:metalink"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="metalink4.xsd">
+	<file name="KB5137299.msu">
+		<language>x64</language>
+		<hash type="sha-1">39076c826f79cf5f914c7765254f17ee244de294</hash>
+		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/51f1bd05-8077-4c13-910d-ec8425783132/public/windows11.0-kb5137299-x64-ndp481_39076c826f79cf5f914c7765254f17ee244de294.msu</url>
+	</file>
+	<file name="KB5135609.cab">
+		<language>x64</language>
+		<hash type="sha-1">86cfe8d10426ba6775d561349d16c0d688273b7e</hash>
+		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/f9c22e3d-f747-45e6-85a2-ed7c767170fb/public/windows11.0-kb5135609-x64_86cfe8d10426ba6775d561349d16c0d688273b7e.cab</url>
+	</file>
+	<file name="KB5135566.msu">
+		<language>x64</language>
+		<hash type="sha-1">3252a3d27b5f97cc344b68f79473bc2e82cac65d</hash>
+		<url>https://catalog.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/bc04a60a-d5af-48ed-92e6-6b6192fa7869/public/windows11.0-kb5135566-x64_3252a3d27b5f97cc344b68f79473bc2e82cac65d.msu</url>
+	</file>
+</metalink>
