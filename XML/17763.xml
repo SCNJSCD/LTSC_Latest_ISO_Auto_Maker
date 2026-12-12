@@ -1,29 +1,29 @@
 ﻿<metalink xmlns="urn:ietf:params:xml:ns:metalink"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="metalink4.xsd">
-	<file name="KB5136490-x86.msu">
+	<file name="KB5143582-x86.msu">
 		<language>x86</language>
-		<hash type="sha-1">5d3b533e0e8ba9de9fed56d5968bbc47fe5850d5</hash>
-		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/updt/2026/11/windows10.0-kb5136490-x86_5d3b533e0e8ba9de9fed56d5968bbc47fe5850d5.msu</url>
+		<hash type="sha-1">de0df55ecafae76bfcbc123a4394b11e2814dc32</hash>
+		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/12/windows10.0-kb5143582-x86_de0df55ecafae76bfcbc123a4394b11e2814dc32.msu</url>
 	</file>
-	<file name="KB5127685-x86.msu">
+	<file name="KB5137289-x86.msu">
 		<language>x86</language>
-		<hash type="sha-1">a0d22924bd476ddca4960f99ffd33f0ad89b7476</hash>
-		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/10/windows10.0-kb5127685-x86-ndp48_a0d22924bd476ddca4960f99ffd33f0ad89b7476.msu</url>
+		<hash type="sha-1">992ace88d0a02e9dbdbf996b155fdb4d27550ddd</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137289-x86-ndp48_992ace88d0a02e9dbdbf996b155fdb4d27550ddd.msu</url>
 	</file>
 	<file name="KB5068795-x86.cab">
 		<language>x86</language>
 		<hash type="sha-1">5c89d836dc4319a961890caff308905872ad1cce</hash>
 		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/crup/2025/10/windows10.0-kb5068795-x86_5c89d836dc4319a961890caff308905872ad1cce.cab</url>
 	</file>
-	<file name="KB5136490-x64.msu">
+	<file name="KB5143582-x64.msu">
 		<language>x64</language>
-		<hash type="sha-1">54372dedcb0fe875848b3b3477f5ce5c213189b0</hash>
-		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/updt/2026/11/windows10.0-kb5136490-x64_54372dedcb0fe875848b3b3477f5ce5c213189b0.msu</url>
+		<hash type="sha-1">a3fdd1b89a3ac5080ad6cf1168696b93db34c5fc</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5143582-x64_a3fdd1b89a3ac5080ad6cf1168696b93db34c5fc.msu</url>
 	</file>
-	<file name="KB5127685-x64.msu">
+	<file name="KB5137289-x64.msu">
 		<language>x64</language>
-		<hash type="sha-1">bf787eddacc3f63fa93c0b2ab51c4a422b3bd316</hash>
-		<url>https://catalog.s.download.windowsupdate.com/d/msdownload/update/software/secu/2026/10/windows10.0-kb5127685-x64-ndp48_bf787eddacc3f63fa93c0b2ab51c4a422b3bd316.msu</url>
+		<hash type="sha-1">5d3b4f017d57280abb45c0854871a2cf447a75b4</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137289-x64-ndp48_5d3b4f017d57280abb45c0854871a2cf447a75b4.msu</url>
 	</file>
 	<file name="KB5068795-x64.cab">
 		<language>x64</language>
