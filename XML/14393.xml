@@ -7,8 +7,8 @@
 	</file>
 	<file name="KB5137295-x86.msu">
 		<language>x86</language>
-		<hash type="sha-1">458ef246722e139b13b09506de04b1c659ce9c8e</hash>
-		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137295-x86-ndp48_458ef246722e139b13b09506de04b1c659ce9c8e.msu</url>
+		<hash type="sha-1">569c74732122fcf35173269da61f9afd23b8ff52</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137295-x86-ndp48_569c74732122fcf35173269da61f9afd23b8ff52.msu</url>
 	</file>
 	<file name="KB5134638-x86.msu">
 		<language>x86</language>
@@ -27,8 +27,8 @@
 	</file>
 	<file name="KB5137295-x64.msu">
 		<language>x64</language>
-		<hash type="sha-1">eb1ccfedc79b8ab6da4e1084f3139ee6e71c2205</hash>
-		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137295-x64-ndp48_eb1ccfedc79b8ab6da4e1084f3139ee6e71c2205.msu</url>
+		<hash type="sha-1">fea0fe9da54b84c464436d8a5fe0adc6df2d1bf0</hash>
+		<url>https://catalog.s.download.windowsupdate.com/c/msdownload/update/software/secu/2026/12/windows10.0-kb5137295-x64-ndp48_fea0fe9da54b84c464436d8a5fe0adc6df2d1bf0.msu</url>
 	</file>
 	<file name="KB5134638-x64.msu">
 		<language>x64</language>
